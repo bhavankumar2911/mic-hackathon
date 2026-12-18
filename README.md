@@ -1,5 +1,7 @@
 # Fill the Gaps: Probabilistic Microscopy Inpainting
 
+**▶ Pitch video:** [watch on Google Drive](https://drive.google.com/file/d/17fwUJ83ZKu8qhF2EjSM03UH9C7qUUQlH/view?usp=sharing)
+
 Submission for challenge **1.2 Fill the Gaps: Probabilistic Microscopy Inpainting and Scan Prediction**.
 
 We reconstruct the missing lines and regions of SICM topography scans of living cells. Measured pixels are never changed, every method reports the official starter-kit metrics on the missing pixels only, and the main method gives a calibrated per-pixel uncertainty map. A closed-loop scan planner uses the frame-to-frame change and this uncertainty to predict which scan lines can be skipped in the next frame (notebook `11`).
